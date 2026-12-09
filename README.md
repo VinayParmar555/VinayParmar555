@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=120&section=header&text=Hey%20there,%20I%27m%20Vinay%20%F0%9F%91%8B&fontSize=32&fontColor=58a6ff&fontAlignY=65&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2a1a,100:0d3b24&height=120&section=header&text=Hey%20there,%20I%27m%20Vinay%20%F0%9F%91%8B&fontSize=32&fontColor=3fb950&fontAlignY=65&animation=fadeIn" width="100%"/>
 
 ###  AI Engineer · IIT Bombay · India
 
@@ -144,7 +144,7 @@ Autonomous **multi-agent** pipeline that posts structured code reviews as GitHub
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=VinayParmar555&theme=dark&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" />
+  <img src="https://streak-stats.demolab.com?user=VinayParmar555&theme=dark&hide_border=true&background=0d1117&ring=3fb950&fire=3fb950&currStreakLabel=3fb950" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0d1117&height=80&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d3b24,50:0f2a1a,100:0d1117&height=80&section=footer" width="100%"/>
